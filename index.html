@@ -6,26 +6,30 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Привет, Я Света</title>
     <link rel="stylesheet" href="style/index.css">
+    <link rel="stylesheet" href="style/header.css">
     <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.9.3/dist/confetti.browser.min.js" defer></script>
     <script src="scripts/confetti.js" defer></script>
+    <script src="scripts/header.js" defer></script>
+
 </head>
 
 <body class="index">
+    <div id="site-header"></div>
     <main class="container">
-        <h1>Привет, Я Света</h1>
+        <h1 data-i18n="pageTitle">Привет, Я Света</h1>
 
-        <p class="bio">
+        <p class="bio" data-i18n="bio1">
             Я ваша милая знакомая из Усти над Лабем
         </p>
-        <p class="bio">
+        <p class="bio" data-i18n="bio2">
             День Рождения у меня 11 августа
         </p>
-        <p class="bio">
+        <p class="bio" data-i18n="bio3">
             Если вы ищите идею, как меня порадовать,
             <br> то этот сайт Вам в этом поможет
         </p>
 
-        <a href="pages/gifts.html" class="button-beautiful">Примеры подарков для Светы</a>
+        <a href="pages/gifts.html" class="button-beautiful" data-i18n="cta">Примеры подарков для Светы</a>
 
     </main>
 </body>

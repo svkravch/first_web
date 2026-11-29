@@ -6,30 +6,33 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="../style/style_gifts.css">
+    <link rel="stylesheet" href="../style/header.css">
     <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.9.3/dist/confetti.browser.min.js" defer></script>
     <script src="../scripts/confetti.js" defer></script>
+    <script src="../scripts/header.js" defer></script>
 </head>
 
 <body class="gifts">
-    <h1>Здесь вы найдете примеры того,
+    <div id="site-header"></div>
+    <h1 data-i18n="giftsHeading">Здесь вы найдете примеры того,
         <br>что поможет вам порадовать Свету
     </h1>
     <br>
-    <a href="beautiful_gifts.html" class="button-beautiful">КРАСИВОЕ</a>
+    <a href="beautiful_gifts.html" class="button-beautiful" data-i18n="btnBeautiful">КРАСИВОЕ</a>
     <br>
-    <a href=delicious_gifts.html class="button-delicious" role="button">ВКУСНОЕ</a>
+    <a href="delicious_gifts.html" class="button-delicious" role="button" data-i18n="btnDelicious">ВКУСНОЕ</a>
     <br>
     <br>
-    <a href=interesting_gifts.html class="button-interesting" role="button">ИНТЕРЕСНОЕ</a>
+    <a href="interesting_gifts.html" class="button-interesting" role="button" data-i18n="btnInteresting">ИНТЕРЕСНОЕ</a>
 
     <br>
     <br>
-    <h3 class="doubts">ЕСЛИ ЕСТЬ СОМНЕНИЯ КАСАТЕЛЬНО ПОДАРКА,
+    <h3 class="doubts" data-i18n="giftsDoubts">ЕСЛИ ЕСТЬ СОМНЕНИЯ КАСАТЕЛЬНО ПОДАРКА,
         <br> КОТОРОГО НЕТ В ПРИМЕРАХ,
         <br> ВЫ МОЖЕТЕ УТОЧНИТЬ У МЕНЯ
     </h3>
     <a class="doubts">
-        <h2 class="button-beautiful">НАПИСАТЬ СВЕТЕ</h2>
+        <h2 class="button-beautiful" data-i18n="btnContact">НАПИСАТЬ СВЕТЕ</h2>
     </a>
 </body>
 
