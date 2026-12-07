@@ -9,6 +9,14 @@ body.gifts {
     padding: 40px 20px;
 }
 
+.disabled {
+  background: #cbd5e1 !important;
+  color: #64748b !important;
+  box-shadow: none !important;
+  cursor: not-allowed !important;
+  opacity: 0.7;
+}
+
 .button-beautiful {
     background: linear-gradient(to bottom right, #EF4765, #FF9A5A);
     border: 0;
